@@ -17,4 +17,6 @@ This year, two of my sessions were selected - *Starting with Microsoft.Extension
 
 Let's have fun together there.
 
+{{ include "attachment" page "csharp.7z" "Demos - Weird C# features you (don't) need to know about" }}
+
 [1]: https://developerdays.eu/warsaw/
