@@ -19,7 +19,7 @@ conferences:
   - title: SQL Server Bootcamp 2026
     date: September 4, 2026
     sessions:
-      - A file or a Mmtadata entry? Two views on what a database is. (with Vladimir Muzny)
+      - A file or a metadata entry? Two views on what a database is. (with Vladimir Muzny)
   - title: WUG Days 2026
     date: September 2-3, 2026
     sessions:
