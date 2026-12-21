@@ -1624,7 +1624,7 @@ articles:
 	* Bc. (BSc. equiv.)
 * 1997 - 2002: Grammar School of Pierre de Coubertin
 
-#### Another education, courses, certificates:
+#### Other education, courses, certificates:
 
 * English exam (corresponding to B2 level)
 * 2017 - 2023: Microsoft Most Valuable Professional
