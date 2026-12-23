@@ -146,7 +146,7 @@ QZSS and NavIC are not used, as they're regional systems with no useful coverage
 
 The setup uses [u-blox NEO-F10T][1] together with a [u-blox ANN-MB1][2] antenna. The NEO-F10T supports nanosecond-level accuracy and includes a TCXO.
 
-The antenna is mounted ~50 cm above the roof with a full 360° view of the sky. A 10 m MRC-240 extension connects the antenna to the module. A ~20 cm brass ground plane is used.
+The antenna is mounted ~50 cm above the roof with a full 360° view of the sky. A 10 m MRC-240 extension connects the antenna to the module. A ~20 cm diameter brass ground plane is used.
 
 ##### Configuration
 
