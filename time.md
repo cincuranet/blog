@@ -173,6 +173,7 @@ Yes, the IPv6 address has `71be` and `c10c` in it - a totally intentional (and s
 
 #### Blog posts
 
+* [{{ include "post_title" 233986 }}][blog5]
 * [{{ include "post_title" 233985 }}][blog4]
 * [{{ include "post_title" 233983 }}][blog3]
 * [{{ include "post_title" 233969 }}][blog2]
@@ -187,3 +188,4 @@ Yes, the IPv6 address has `71be` and `c10c` in it - a totally intentional (and s
 [blog2]: {{ include "post_link" 233969 }}
 [blog3]: {{ include "post_link" 233983 }}
 [blog4]: {{ include "post_link" 233985 }}
+[blog5]: {{ include "post_link" 233986 }}
